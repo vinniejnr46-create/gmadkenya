@@ -1,0 +1,6 @@
+{
+  "name": "GMAD — Growing to Make a Difference",
+  "description": "A clean, modern multi-page community organization website for GMAD (Growing to Make a Difference), featuring community projects, an interactive events calendar, about us, and volunteer contact.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
